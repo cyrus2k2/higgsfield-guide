@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 短剧运镜提示词包 · 引路人</title>
+<style>
+:root{--bg:#0e0f13;--card:#171921;--line:#262a36;--text:#f2f3f5;--muted:#a8adb8;--accent:#f5b942;--accent2:#7dd3fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+a{color:var(--accent2)}.wrap{max-width:760px;margin:0 auto;padding:0 20px 80px}
+h1{font-size:28px;line-height:1.35;margin:40px 0 8px}h2{font-size:20px;margin:36px 0 10px;border-left:4px solid var(--accent);padding-left:12px}
+p,li{color:#d6d9de}.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+.btn{display:inline-block;background:var(--accent);color:#141414;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px}
+code{background:#0b0c10;padding:2px 6px;border-radius:6px;font-size:13px}
+pre{background:#0b0c10;padding:14px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.6;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-top:18px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="muted"><a href="index.html">← 回引路人主页</a></p>
+<h1>AI 短剧运镜提示词包</h1>
+<p class="muted">引路人免费资料 v1 · 2026-12-07 · 适用于 Higgsfield 等主流 AI 视频平台（各平台按钮/预设名称不同，提示词结构通用）</p>
+
+<h2>使用方法（先讲规矩，再给模板）</h2>
+<ol>
+<li><b>一条提示词只写一个运镜。</b>推 + 摇 + 升降写在一起，模型必然糊给你看。复杂镜头拆段拍、后期拼。</li>
+<li><b>结构公式</b>：主体 + 动作 + 场景 + 光影 + 运镜（一个） + 速度/幅度 + 风格收尾词。</li>
+<li><b>先定首帧，再谈运镜。</b>短剧先用定妆图/场景图做首帧图生视频，一致性比纯文字生成高一个量级。</li>
+<li><b>出片默认要无对白原声的画面</b>，配音走后期全轨法（配音轨 + 气氛轨），不要指望模型原声对口型。</li>
+</ol>
+
+<h2>一、基础运镜模板（12 个）</h2>
+<table>
+<tr><th>运镜</th><th>英文模板（替换 [] 部分）</th><th>短剧用法</th></tr>
+<tr><td>缓推</td><td><code>slow dolly in toward [subject], shallow depth of field, cinematic lighting</code></td><td>情绪戏逼近主角脸</td></tr>
+<tr><td>缓拉</td><td><code>slow dolly out revealing [environment], [subject] stays centered</code></td><td>场尾交代环境/孤独感</td></tr>
+<tr><td>横移跟拍</td><td><code>tracking shot following [subject] walking through [location], steady camera</code></td><td>主角过街、巡场</td></tr>
+<tr><td>环绕</td><td><code>slow orbital shot around [subject], background parallax, dramatic sky</code></td><td>定妆亮相、Boss 登场</td></tr>
+<tr><td>升镜</td><td><code>crane shot rising from [low detail] up to reveal [wide scene]</code></td><td>开场定调、场景揭示</td></tr>
+<tr><td>俯冲</td><td><code>aerial dive shot descending toward [subject/location], fast but smooth</code></td><td>追逐戏转场</td></tr>
+<tr><td>手持晃动</td><td><code>handheld camera, subtle shake, documentary realism, close on [subject]</code></td><td>紧张、纪实感场面</td></tr>
+<tr><td>荷兰角</td><td><code>dutch angle, tilted frame, uneasy atmosphere, [subject] in foreground</code></td><td>反派、压迫感</td></tr>
+<tr><td>过肩</td><td><code>over-the-shoulder shot from behind [character A], facing [character B], dialogue scene</code></td><td>对话戏（避开手部特写，防穿帮）</td></tr>
+<tr><td>特写定格</td><td><code>extreme close-up on [eyes/hands/object], micro movement only, tense mood</code></td><td>关键道具、情绪点</td></tr>
+<tr><td>变焦推</td><td><code>dolly zoom effect, background stretching while [subject] stays same size, vertigo feel</code></td><td>震惊、真相揭露瞬间</td></tr>
+<tr><td>FPV 穿越</td><td><code>FPV drone shot flying through [space], continuous motion, no cuts</code></td><td>场景巡游、游戏地图展示</td></tr>
+</table>
+
+<h2>二、短剧场景包（8 个即用组合）</h2>
+<ol>
+<li><b>开场定调</b>：<code>crane shot rising over [border town at dusk], humid haze, warm sodium lights, cinematic color grade</code></li>
+<li><b>对峙戏</b>：两人分开各拍过肩镜头，后期正反打拼接，不要一镜双人对白。</li>
+<li><b>雨夜戏</b>：<code>tracking shot, wet street reflections, neon signs, rain visible in backlight</code>——先 5 秒试段。</li>
+<li><b>追逐戏</b>：FPV 穿越 + 手持跟拍两段拼接，单段不超过 5 秒。</li>
+<li><b>情绪独白</b>：缓推特写，提示词写明 <code>micro movement only</code>。</li>
+<li><b>道具揭示</b>：特写定格 + 缓推，道具放画面中心，<code>single spotlight</code>。</li>
+<li><b>转场空镜</b>：升镜或俯冲空镜 3–5 秒，盖转场音效，是最便宜的节奏工具。</li>
+<li><b>片头定调</b>：环绕主体 + 统一风格收尾词（如 <code>teal and orange grade, anamorphic look</code>），每集复用同一条。</li>
+</ol>
+
+<h2>三、风格收尾词库</h2>
+<ul>
+<li>电影感通用：<code>cinematic lighting, shallow depth of field, film grain, 24fps look</code></li>
+<li>犯罪/悬疑：<code>moody low-key lighting, teal shadows, high contrast</code></li>
+<li>都市/情感：<code>soft window light, warm tones, gentle bokeh</code></li>
+<li>动作：<code>high shutter speed look, dynamic motion blur on background only</code></li>
+</ul>
+
+<h2>四、避坑清单（实测教训）</h2>
+<ol>
+<li><b>手部特写是头号穿帮点</b>：能用背影/过肩就不用正脸手部动作；必须拍手时让手静止或持物。</li>
+<li><b>衣服纹理</b>：纯色深色衣服比花纹安全得多；花纹在生成中会「流动」。</li>
+<li><b>背景文字</b>：横幅、招牌、屏幕文字大概率乱码——让背景虚化或避开文字区域构图。</li>
+<li><b>一条只打一个运镜</b>，贪多必糊。</li>
+<li><b>先小样后大段</b>：新场景先出 5 秒试段验光影和一致性，再出正式段，省 credits。</li>
+<li><b>AI 生成画面如实标注</b>：对外发布时注明示意 / AI 生成，别当实拍用。</li>
+</ol>
+
+<h2>五、成本速查（Higgsfield，2026-12 核查值，以官网为准）</h2>
+<div class="card">
+<p>Starter $19/月（270 credits）：只够试水，短剧量产不够用<br>
+Plus $59/月（1,200 credits，年付 $47/月）：短剧副业的起步档，本包默认按此档写<br>
+Ultra $129/月（3,000 credits）：日更量产再考虑</p>
+<p>经教程链接注册的新账号有最高 50% 首付折扣（限时 3 小时）——先想好买哪档再点链接注册，折扣窗口别浪费在犹豫上。</p>
+<p><a class="btn" href="https://higgsfield.ai?fpr=cyrus-298fab" target="_blank" rel="noopener">注册 Higgsfield 开始跟练 →</a></p>
+<p class="muted">联盟链接：你经它订阅，我会获得佣金，不增加你的费用。</p>
+</div>
+
+<footer>
+<p>本资料由《引路人》教程线免费提供。文中含联盟链接说明见上；订阅后可退订，退订不影响已领取资料。下一条教程：同一个角色拍 40 场不换脸——AI 短剧一致性工作流。</p>
+<p><a href="index.html">← 回引路人主页</a></p>
+</footer>
+</div>
+</body>
+</html>

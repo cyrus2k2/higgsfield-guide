@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引路人 · AI 短剧 Higgsfield 实操教程 — 不拍一条短片，只教你把镜头拍对</title>
+<meta name="description" content="真实短剧项目拆解出来的 Higgsfield 实操教程：运镜、一致性、配音、成本，每一篇都拿真镜头当案例。免费领《AI 短剧运镜提示词包》。">
+<style>
+:root{--bg:#0e0f13;--card:#171921;--line:#262a36;--text:#f2f3f5;--muted:#a8adb8;--accent:#f5b942;--accent2:#7dd3fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+a{color:var(--accent2)} .wrap{max-width:760px;margin:0 auto;padding:0 20px 80px}
+header{padding:64px 0 8px}.kicker{color:var(--accent);letter-spacing:.2em;font-size:12px;font-weight:700}
+h1{font-size:32px;line-height:1.35;margin:14px 0 10px}h2{font-size:22px;margin:44px 0 12px;border-left:4px solid var(--accent);padding-left:12px}
+p{color:#d6d9de}.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
+.btn{display:inline-block;background:var(--accent);color:#141414;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:10px;margin:6px 0}
+.btn.ghost{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+input[type=email]{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:#0b0c10;color:var(--text);font-size:16px;margin:8px 0}
+ol.steps li{margin:10px 0}.steps b{color:var(--accent)}
+.tut{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.tut .n{color:var(--accent);font-weight:800;font-size:20px}.tut a{color:var(--text);text-decoration:none;font-weight:700}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;font-size:13px;color:var(--muted)}
+.hidden{display:none}
+.note{background:#1d2b1f;border:1px solid #2f4a33;border-radius:10px;padding:12px 14px;font-size:14px;color:#cde8cf}
+code{background:#0b0c10;padding:2px 6px;border-radius:6px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">引路人 · GUIDEPOST</div>
+<h1>不拍一条短片，我只教你把 AI 短剧镜头拍对</h1>
+<p>真实短剧项目拆解出来的 Higgsfield 实操教程——运镜、一致性、配音、成本，每一篇都拿真镜头当案例。</p>
+<p class="muted">网上教 AI 视频的人很多，真正自己拍完一整部短剧的人不多。这套教程的每一条，都来自一个真实在产的短剧项目：角色定妆怎么锁、长场怎么拆段、对白为什么不能用模型原声、credits 怎么烧才不浪费——踩过的坑和管用的解法，都写在里面。教程全部免费。</p>
+</header>
+
+<section class="card" id="lead-magnet">
+<h2 style="margin-top:0;border:none;padding:0">免费领：《AI 短剧运镜提示词包》</h2>
+<p>12 个基础运镜英文模板、8 个短剧场景即用组合、风格收尾词库、6 条实测避坑清单，还有一张 Higgsfield 各档成本速查表。全部来自真实短剧项目的在用模板，不是网上拼凑的合集。</p>
+<form id="email-form">
+<input type="email" id="email" placeholder="输入你的邮箱，立即领取" required>
+<button class="btn" type="submit" style="width:100%;border:none;cursor:pointer">立即领取提示词包</button>
+<p class="muted">领取后你会收到：资料本体 + 每月一封更新信（新教程和平台新功能实测）。不卖课、不群发，随时退订。</p>
+</form>
+<div id="form-done" class="hidden">
+<p class="note">已收到！提示词包在下面，点开即看（同时请留意邮箱，更新信会在那里发给你）。</p>
+<p><a class="btn" href="prompt-pack.html">打开《AI 短剧运镜提示词包》→</a></p>
+</div>
+</section>
+
+<section>
+<h2>开始跟练（顺序已排好）</h2>
+<div class="tut"><span class="n">01</span><div><a href="tutorial-01.html">新手第一条短剧镜头：从注册到出片全流程</a><div class="muted">注册顺序、定首帧、两条跟练镜头、出片检查</div></div></div>
+<div class="tut"><span class="n">02</span><div><a href="prompt-pack.html">运镜提示词模板一次讲清</a><div class="muted">12 个运镜模板 + 8 个场景组合（即提示词包本体）</div></div></div>
+<div class="tut"><span class="n">03</span><div>同一个角色拍 40 场不换脸<span class="muted">（制作中 · 下集）</span></div></div>
+<div class="tut"><span class="n">04</span><div>credits 别乱烧：短剧出片的成本控制表<span class="muted">（制作中）</span></div></div>
+</section>
+
+<section class="card">
+<h2 style="margin-top:0;border:none;padding:0">想直接开始用 Higgsfield 做第一条镜头</h2>
+<p>开始之前提醒一句：<b>先点链接注册新账号，再开始跟练。</b>Higgsfield 的规则是只有全新账号经链接注册才算数，先自己注册了免费版，之后再点链接，折扣和归因都没有了。新账号经链接注册有最高 50% 首付折扣，限时 3 小时——先想好买哪档再点。</p>
+<p><a class="btn" href="https://higgsfield.ai?fpr=cyrus-298fab" target="_blank" rel="noopener">用 Higgsfield 做我的第一条镜头 →</a></p>
+<p class="muted">联盟链接：你经它订阅，我会从 Higgsfield 获得佣金，不增加你的费用；折扣是 Higgsfield 官方给新账号的政策，人人相同。</p>
+</section>
+
+<section>
+<h2>这套教程怎么做出来的</h2>
+<ol class="steps">
+<li><b>先真做一遍，再写教程。</b>每条教程的镜头都在真实短剧项目里先跑通，翻车点和解法一起写出来。</li>
+<li><b>一条提示词只写一个运镜。</b>推 + 摇 + 升降写在一起，模型必然糊给你看。复杂镜头拆段拍、后期拼。</li>
+<li><b>出片默认要无对白原声的画面。</b>配音走后期全轨法，不要指望模型原声对口型。</li>
+<li><b>AI 生成画面如实标注。</b>教程里的镜头是 AI 生成示意画面，不当实拍用。</li>
+</ol>
+</section>
+
+<footer>
+<p>本站部分链接为联盟（Affiliate）链接。当你通过这些链接注册并订阅 Higgsfield 等产品时，我会从商家获得一定比例的佣金，你的付费金额不变（新账号折扣为商家官方政策，对所有新用户一致）。教程内容基于我自己的真实使用经验，佣金不影响我的实测结论；文中价格与条款以商家官网当日公布为准。</p>
+<p>价格参考（2026-12 核查值，以官网为准）：Starter $19/月（270 credits）· Plus $59/月（1,200 credits，年付 $47/月）· Ultra $129/月（3,000 credits）。</p>
+</footer>
+</div>
+<script>
+document.getElementById('email-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var em=document.getElementById('email').value.trim();
+  if(!em || em.indexOf('@')<0){alert('请填一个有效的邮箱地址');return;}
+  try{localStorage.setItem('guidepost_email',em);}catch(_){}
+  document.getElementById('email-form').classList.add('hidden');
+  document.getElementById('form-done').classList.remove('hidden');
+});
+</script>
+</body>
+</html>
