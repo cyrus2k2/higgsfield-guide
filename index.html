@@ -37,8 +37,8 @@ code{background:#0b0c10;padding:2px 6px;border-radius:6px;font-size:13px}
 <section class="card" id="lead-magnet">
 <h2 style="margin-top:0;border:none;padding:0">免费领：《AI 短剧运镜提示词包》</h2>
 <p>12 个基础运镜英文模板、8 个短剧场景即用组合、风格收尾词库、6 条实测避坑清单，还有一张 Higgsfield 各档成本速查表。全部来自真实短剧项目的在用模板，不是网上拼凑的合集。</p>
-<form id="email-form">
-<input type="email" id="email" placeholder="输入你的邮箱，立即领取" required>
+<form id="email-form" action="https://buttondown.com/api/emails/embed-subscribe/higgsfield-guide" method="post">
+<input type="email" id="email" name="email" placeholder="输入你的邮箱，立即领取" required>
 <button class="btn" type="submit" style="width:100%;border:none;cursor:pointer">立即领取提示词包</button>
 <p class="muted">领取后你会收到：资料本体 + 每月一封更新信（新教程和平台新功能实测）。不卖课、不群发，随时退订。</p>
 </form>
@@ -84,8 +84,11 @@ document.getElementById('email-form').addEventListener('submit',function(e){
   var em=document.getElementById('email').value.trim();
   if(!em || em.indexOf('@')<0){alert('请填一个有效的邮箱地址');return;}
   try{localStorage.setItem('guidepost_email',em);}catch(_){}
+  var fd=new FormData();fd.append('email',em);fd.append('embed','1');
+  fetch('https://buttondown.com/api/emails/embed-subscribe/higgsfield-guide',{method:'POST',mode:'no-cors',body:fd}).catch(function(){});
   document.getElementById('email-form').classList.add('hidden');
-  document.getElementById('form-done').classList.remove('hidden');
+  var done=document.getElementById('form-done');done.classList.remove('hidden');
+  var note=done.querySelector('.note');if(note){note.textContent='已收到！请去邮箱点确认订阅（Buttondown 会发一封确认信，点了才算订阅成功）。提示词包在下面，点开即看。';}
 });
 </script>
 </body>
